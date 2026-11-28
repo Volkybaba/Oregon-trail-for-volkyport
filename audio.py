@@ -3,7 +3,7 @@
 speaker with period (w0+w1)*24 cycles from a pitch table, for duration*256*24 cycles. Pitch table recovered from the runtime image."""
 import wave
 from array import array
-CYC=24.0; CLOCK=1_023_000.0; RATE=22050
+CYC=96.0; CLOCK=1_023_000.0; RATE=22050
 
 def pitch_table(img,base=0x3400,addr=0x7FC8,n=64):
     return [(img[addr-base+2*i],img[addr-base+2*i+1]) for i in range(n)]
