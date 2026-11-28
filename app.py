@@ -70,7 +70,9 @@ class App:
         now=time.time()
         for b,(t0,tl) in list(self.held.items()):
             if b in DIRS and now-t0>0.40 and now-tl>0.09: self.held[b][1]=now; self.press(b)
-        if 'SELECT' in self.held and 'START' in self.held and now-max(self.held['SELECT'][0],self.held['START'][0])>0.6: self.done=True
+        if 'SELECT' in self.held and 'START' in self.held:
+            self.log('quit: SELECT+START')
+            self.done=True
         if 'X' in self.held and 'START' in self.held and now-max(self.held['X'][0],self.held['START'][0])>1.0: self.start_setup()      # hold START+X: redo button setup
     # ---- game thread ----
     def run_game(self,program='MENU'):
