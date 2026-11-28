@@ -1,0 +1,42 @@
+name: Build PortMaster Release
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [ main ]
+    paths-ignore:
+      - '**.md'
+
+jobs:
+  package-port:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Run PortMaster packager
+        run: |
+          mkdir -p dist/portmaster
+          python3 build_portmaster.py dist/portmaster
+
+      - name: Verify generated files
+        run: |
+          ls -la dist/portmaster
+          chmod +x "dist/portmaster/Oregon Trail.sh"
+
+      - name: Create PortMaster Zip
+        run: |
+          cd dist/portmaster
+          zip -r ../OregonTrail-PortMaster.zip .
+
+      - name: Upload PortMaster Zip Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: OregonTrail-PortMaster
+          path: dist/OregonTrail-PortMaster.zip
