@@ -2,6 +2,8 @@
 
 # Oregon Trail (Apple IIe, MECC 1984) - native Python runtime  [work in progress]
 
+![Screenshot](screenshot.png)
+
 Runs the ORIGINAL tokenized Applesoft BASIC from your own .dsk images on portmaster.
  the Applesoft interpreter (applesoft.py) executes the game's BASIC directly, and MECC's
 custom `&` machine-code extensions are reimplemented natively (game.py + textengine.py).
