@@ -7,6 +7,34 @@ Runs the ORIGINAL tokenized Applesoft BASIC from your own .dsk images on portmas
 custom `&` machine-code extensions are reimplemented natively (game.py + textengine.py).
 No game assets are included - supply your own disk images.
 
+## Türkçe
+
+Devam eden çalışma: kendi .dsk disk görüntülerinizdeki ORİJİNAL token'lı Applesoft BASIC'i PortMaster üzerinde çalıştırır. Applesoft yorumlayıcısı (applesoft.py) oyunun BASIC'ini doğrudan çalıştırır, MECC'in özel `&` makine kodu uzantıları yerel olarak yeniden uygulanmıştır (game.py + textengine.py). Oyun varlığı dahil değildir — kendi disk görüntülerinizi sağlamalısınız. Başından sonuna oynanabilir (betikli tuşlarla doğrulandı); SDL2 arka ucu, ses çıkışı ve başlatma betiği henüz cihazda test edilmedi. Ayrıntılar (Files, Status, Handheld / PortMaster) aşağıda İngilizce verilmiştir.
+
+## English
+
+Work in progress: runs the ORIGINAL tokenized Applesoft BASIC from your own .dsk images on PortMaster. The Applesoft interpreter (applesoft.py) executes the game's BASIC directly, and MECC's custom `&` machine-code extensions are reimplemented natively (game.py + textengine.py). No game assets are included — supply your own disk images. Playable end to end (verified with scripted keys); the SDL2 backend, audio output, and the launch script are not yet tested on device. Details (Files, Status, Handheld / PortMaster) follow below.
+
+## Español
+
+Trabajo en curso: ejecuta el Applesoft BASIC tokenizado ORIGINAL desde tus propias imágenes .dsk en PortMaster. El intérprete de Applesoft (applesoft.py) ejecuta directamente el BASIC del juego, y las extensiones personalizadas de código máquina `&` de MECC están reimplementadas de forma nativa (game.py + textengine.py). No se incluyen recursos del juego: debes aportar tus propias imágenes de disco. Jugable de principio a fin (verificado con teclas programadas); el backend SDL2, la salida de audio y el script de lanzamiento aún no se han probado en el dispositivo. Los detalles (Files, Status, Handheld / PortMaster) están más abajo en inglés.
+
+## Português (BR)
+
+Trabalho em andamento: executa o Applesoft BASIC tokenizado ORIGINAL das suas próprias imagens .dsk no PortMaster. O interpretador Applesoft (applesoft.py) executa o BASIC do jogo diretamente, e as extensões personalizadas de código de máquina `&` da MECC foram reimplementadas nativamente (game.py + textengine.py). Nenhum recurso do jogo está incluído — forneça suas próprias imagens de disco. Jogável do início ao fim (verificado com teclas programadas); o backend SDL2, a saída de áudio e o script de lançamento ainda não foram testados no dispositivo. Os detalhes (Files, Status, Handheld / PortMaster) estão abaixo em inglês.
+
+## 中文
+
+进行中的工作：在 PortMaster 上运行你自己的 .dsk 镜像中的原始 token 化 Applesoft BASIC。Applesoft 解释器（applesoft.py）直接执行游戏的 BASIC，MECC 自定义的 `&` 机器码扩展已原生重新实现（game.py + textengine.py）。不包含任何游戏资源——你需要提供自己的磁盘镜像。可以从头玩到尾（已用脚本按键验证）；SDL2 后端、音频输出和启动脚本尚未在设备上测试。详情（Files、Status、Handheld / PortMaster）见下文英文部分。
+
+## 日本語
+
+作業中：自分の .dsk イメージにあるオリジナルのトークン化 Applesoft BASIC を PortMaster 上で実行します。Applesoft インタープリター（applesoft.py）がゲームの BASIC を直接実行し、MECC のカスタム `&` マシンコード拡張はネイティブに再実装されています（game.py + textengine.py）。ゲームアセットは含まれていません。自分のディスクイメージを用意してください。最初から最後までプレイ可能（スクリプト化したキー入力で検証済み）。SDL2 バックエンド、オーディオ出力、起動スクリプトはまだ実機でテストされていません。詳細（Files、Status、Handheld / PortMaster）は以下に英語で記載されています。
+
+## 한국어
+
+진행 중인 작업: 자신의 .dsk 이미지에서 원본 토큰화 Applesoft BASIC을 PortMaster에서 실행합니다. Applesoft 인터프리터(applesoft.py)가 게임의 BASIC을 직접 실행하고, MECC의 맞춤 `&` 머신 코드 확장은 네이티브로 다시 구현되었습니다(game.py + textengine.py). 게임 자산은 포함되어 있지 않으므로 자신의 디스크 이미지를 제공해야 합니다. 처음부터 끝까지 플레이할 수 있습니다(스크립트 키 입력으로 검증됨). SDL2 백엔드, 오디오 출력, 실행 스크립트는 아직 기기에서 테스트되지 않았습니다. 자세한 내용(Files, Status, Handheld / PortMaster)은 아래에 영어로 나와 있습니다.
+
 ## Files
 - disk.py        DOS 3.3 .dsk reader
 - applesoft.py   Applesoft interpreter (lexer for tokenized programs, ONERR/RESUME, FN, arrays, DATA, USR/PEEK/POKE hooks)
